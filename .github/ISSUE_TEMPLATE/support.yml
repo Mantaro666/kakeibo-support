@@ -1,0 +1,36 @@
+name: YOHAKU support / サポート
+description: Report a problem or request a feature. / 不具合報告・機能要望
+title: "[Support] "
+labels:
+  - support
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Never include real financial amounts, backup files, or other personal information.
+        実際の金額、バックアップファイル、その他の個人情報は記載しないでください。
+  - type: dropdown
+    id: request_type
+    attributes:
+      label: Request type / 種類
+      options:
+        - Bug report / 不具合
+        - Feature request / 機能要望
+        - Privacy question / プライバシー
+        - Other / その他
+    validations:
+      required: true
+  - type: input
+    id: environment
+    attributes:
+      label: Environment / 利用環境
+      description: iPhone model, iOS version, and YOHAKU version / iPhone機種、iOS、YOHAKUのバージョン
+    validations:
+      required: true
+  - type: textarea
+    id: details
+    attributes:
+      label: Details / 内容
+      description: Explain the issue and steps to reproduce it without including personal information. / 個人情報を含めず、内容と再現手順を記載してください。
+    validations:
+      required: true
